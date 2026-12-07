@@ -10,7 +10,7 @@ DATE = info['dateStr']
 TIME = info['timeStr']
 POST_AVATAR = info['avatar']
 
-LBL = re.compile(r"^(Comment|Reply) by (.*?)(?: to (.*?)'s (?:comment|reply))? \d+ (?:second|minute|hour|day|week|month|year)s? ago$")
+LBL = re.compile(r"^(Comment|Reply) by (.*?)(?: to (.*?)'s (?:comment|reply))? (?:about )?(?:\d+|an?) (?:second|minute|hour|day|week|month|year)s? ago$")
 
 comments = []
 for it in items[1:]:
